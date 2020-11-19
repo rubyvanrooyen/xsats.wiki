@@ -1,6 +1,6 @@
 # Xsats Target and Observation Management
 
-<img align="right" src="https://github.com/rubyvanrooyen/xsats/blob/main/wiki_images/TOMSechosystem.png" height = 300px>
+<img align="right" src="https://github.com/rubyvanrooyen/xsats/blob/main/wiki_images/TOMSechosystem.png" height = 350px>
 The TOM Toolkit provides the basic software framework for housing and management of transient target information. 
 Each TOM installation provides a common interface and contains a basic SQLite database to house the relevant per target/observation information.    
 This structure is cross-compatible with all TOM systems and if made available, can be used to request observations from all observatories in the TOM network.
@@ -53,6 +53,8 @@ The basics steps to set up a TOM system by migrating an existing application bas
 
 ---
 
+
+## Implementation
 
 The TOM interfaces with alert broadcast and telescope systems via plug-ins provided by the observatories.   
 ```
