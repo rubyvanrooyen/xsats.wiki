@@ -26,7 +26,7 @@ Can be used to directly search and insert a target, or in case of manual or aler
 ---
 
 
-<img align="left" src="https://github.com/rubyvanrooyen/xsats/blob/main/wiki_images/TOMworkflow.png" height = 800px>
+<img align="left" src="https://github.com/rubyvanrooyen/xsats/blob/main/wiki_images/TOMworkflow.png" height = 770px>
 
 ## Deploying a TOM system
 The basics steps to set up a TOM system by migrating an existing application based on emails (`Xsats`)
